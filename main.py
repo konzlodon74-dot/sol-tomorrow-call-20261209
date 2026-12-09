@@ -1,8 +1,8 @@
 import os
 
 SENTENCE = (
-    "Tomorrow, Thursday, SOL closes at $138.40 as ETF desks front-run the "
-    "staking-yield vote, forcing shorts in thin spot books to cover late."
+    "Tomorrow, Thursday, SOL closes exactly at $138.40 as ETF desks "
+    "front-run the staking-yield vote and squeeze late shorts in thin books."
 )
 
 
